@@ -22,9 +22,9 @@
 획득하면 10초 동안 점프력이 강화되며, 강화중엔 스코어 옆에 강화 아이콘이 표시된다.  
 
 ![2024-01-04 16 42 13](https://github.com/yuzy1022/2D-Run-game/assets/112682861/7233d758-16cc-47cf-b9d3-43906d162d06)  
-체력 회복
+체력 회복  
 획득하면 목숨이 한 개 증가한다.  
 
 ![image](https://github.com/yuzy1022/2D-Run-game/assets/112682861/dec7cb9b-e957-4861-a04c-4e5403dd0a1e)  
-코인
+코인  
 스코어 +5점
